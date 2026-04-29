@@ -1,0 +1,55 @@
+body.light {
+  background-color: #f5f7fa;
+  color: #111827;
+  --app-bg: #f5f7fa;
+  --app-text: #111827;
+  --hdr-bg: rgba(255, 255, 255, 0.8);
+  --hdr-border: 1px solid rgba(0, 0, 0, 0.08);
+  --nav-bg: rgba(0, 0, 0, 0.05);
+  --nav-border: 1px solid rgba(0, 0, 0, 0.05);
+  --nav-text-active: #ffffff;
+  --nav-text: #666666;
+  --card-bg: #ffffff;
+  --card-border: 1px solid rgba(0, 0, 0, 0.08);
+  --inp-bg: rgba(0, 0, 0, 0.03);
+  --inp-border: 1px solid rgba(0, 0, 0, 0.1);
+  --inp-text: #111827;
+  --btn-s-bg: rgba(0, 0, 0, 0.06);
+  --btn-s-border: 1px solid rgba(0, 0, 0, 0.1);
+  --btn-s-text: #333333;
+  --tag-bg: rgba(76, 195, 247, 0.15);
+  --tag-border: 1px solid rgba(76, 195, 247, 0.3);
+  --text-muted: #666666;
+  --border-muted: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.dark {
+  background-color: #080816;
+  color: #e8e8f0;
+  --app-bg: linear-gradient(135deg, #080816 0%, #0d1b2a 50%, #080816 100%);
+  --app-text: #e8e8f0;
+  --hdr-bg: rgba(255, 255, 255, 0.03);
+  --hdr-border: 1px solid rgba(255, 255, 255, 0.07);
+  --nav-bg: rgba(255, 255, 255, 0.05);
+  --nav-border: 1px solid rgba(255, 255, 255, 0.07);
+  --nav-text-active: #ffffff;
+  --nav-text: #888888;
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: 1px solid rgba(255, 255, 255, 0.07);
+  --inp-bg: rgba(255, 255, 255, 0.06);
+  --inp-border: 1px solid rgba(255, 255, 255, 0.10);
+  --inp-text: #e8e8f0;
+  --btn-s-bg: rgba(255, 255, 255, 0.07);
+  --btn-s-border: 1px solid rgba(255, 255, 255, 0.10);
+  --btn-s-text: #ffffff;
+  --tag-bg: rgba(76, 195, 247, 0.12);
+  --tag-border: 1px solid rgba(76, 195, 247, 0.25);
+  --text-muted: #888888;
+  --border-muted: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
